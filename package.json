@@ -1,0 +1,39 @@
+{
+  "name": "@freightbenchmarks/landed-cost-calculator",
+  "version": "1.0.0",
+  "description": "Landed cost of a US import container shipment: goods, freight, duty, MPF, HMF and the charges billed after arrival, line by line.",
+  "license": "GPL-3.0-only",
+  "author": "Freight Benchmarks (https://freightbenchmarks.com/)",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "customs-fees.example.json"
+  ],
+  "scripts": {
+    "test": "node test/landed.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Freight-Benchmarks/landed-cost-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Freight-Benchmarks/landed-cost-calculator/issues"
+  },
+  "homepage": "https://freightbenchmarks.com/landed-cost-calculator/",
+  "keywords": [
+    "landed-cost",
+    "import",
+    "customs",
+    "duty",
+    "mpf",
+    "merchandise-processing-fee",
+    "hmf",
+    "harbor-maintenance-fee",
+    "freight",
+    "container",
+    "calculator"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

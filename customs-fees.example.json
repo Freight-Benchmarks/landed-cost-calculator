@@ -1,0 +1,17 @@
+{
+  "note": "Statutory US customs user fees: public law, not measured figures. US Customs and Border Protection (CBP) adjusts the MPF minimum and maximum for inflation every October 1, so treat this file as an example that goes out of date. The current values are kept at https://freightbenchmarks.com/landed-cost-calculator/ . Check them against the Federal Register notice below before you rely on them.",
+  "fiscal_year": 2027,
+  "effective_from": "2026-10-01",
+  "source": {
+    "name": "Customs User Fees To Be Adjusted for Inflation in Fiscal Year 2027, CBP Dec. 26-14, 91 FR 48398 (July 31, 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/07/31/2026-15530/customs-user-fees-to-be-adjusted-for-inflation-in-fiscal-year-2027"
+  },
+  "mpf": {
+    "rate_pct": 0.3464,
+    "min_usd": 34.58,
+    "max_usd": 670.86
+  },
+  "hmf": {
+    "rate_pct": 0.125
+  }
+}
